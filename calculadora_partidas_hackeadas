@@ -1,0 +1,35 @@
+// Classe para armazenar o resultado (saldo e nível)
+static class Resultado {
+    int saldo;
+    String nivel;
+
+    Resultado(int saldo, String nivel) {
+        this.saldo = saldo;
+        this.nivel = nivel;
+    }
+}
+
+/**
+ * Recebe a quantidade de vitórias e derrotas.
+ * Retorna um objeto Resultado com o saldo (vitorias - derrotas) e o nível.
+ *
+ * Regras de nível baseado nas vitórias:
+ *  <=10  -> Ferro
+ *  11-20 -> Bronze
+ *  21-50 -> Prata
+ *  51-80 -> Ouro
+ *  81-90 -> Diamante
+ *  91-100-> Lendário
+ *  >=101 -> Imortal
+ */
+public static Resultado calcularNivel(int vitorias, int derrotas) {
+    int saldo = vitorias - derrotas;
+    String nivel;
+
+    if (vitorias <= 10) {
+        nivel = "Ferro";
+    } else if (vitorias <= 20) {
+        nivel = "Bronze";
+    } else if (vitorias <= 50) {
+        nivel = "Prata";
+    } else if (vitorias <= 80)*
